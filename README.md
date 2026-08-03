@@ -7,7 +7,7 @@ Guidance is derived from a research pass over public tech launch posts collected
 ## Install
 
 ```bash
-git clone https://github.com/benzc/write-tech-launch-posts.git \
+git clone https://github.com/benjamzc/write-tech-launch-posts.git \
   ~/.codex/skills/write-tech-launch-posts
 ```
 
