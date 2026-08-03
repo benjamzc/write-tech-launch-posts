@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Tech Launch Posts"
+  short_description: "Draft evidence-informed tech launch posts"
+  default_prompt: "Use $write-tech-launch-posts to draft three distinct X launch posts from my product brief."
